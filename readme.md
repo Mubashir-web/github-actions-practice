@@ -2,7 +2,7 @@
 
 # 1- Workflows
 
-Require folder '/github/workflows'
+Require folder '.github/workflows'
 
 
 
