@@ -1,0 +1,18 @@
+# workflow should have name
+name: Hello
+#on is required to determine upon what action the workflow should trigger
+on:
+#here workflow means the workflow trigger only upon manual run, there are other option like upon commit and pull request
+  workflow_dispatch: 
+#job must be inide workflow
+jobs:
+#there can be multiple jobs, so each job like "say-hello" should be in key format inside job dictionary
+  say-hello:
+  # each job runs inside a ephemral container, which will be deleted immediately after jib complete, we need to mention the required os.
+    runs-on: ubuntu-latest
+    #this denotes what the job shoud do, anme is just a step name, the real task is under run.
+    steps:
+      - name: say hello
+        run: echo "hello"
+
+#action prebuilt commands inside steps
